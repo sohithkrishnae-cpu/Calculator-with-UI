@@ -32,16 +32,6 @@ The aim was to gain practical experience with Java programming and understand ho
 - 🖥️ Interactive graphical user interface
 - ⚡ Real-time user interaction
 
-## 📸 Preview
-
-Here is a look at the calculator application:
-
-<div align="center">
-
-![Java Calculator Screenshot](screenshots/calculator.png)
-
-</div>
-
 ## 🛠️ Built With
 
 - **Java** – Core programming language
