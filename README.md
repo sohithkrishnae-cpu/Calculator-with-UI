@@ -32,17 +32,21 @@ The aim was to gain practical experience with Java programming and understand ho
 - 🖥️ Interactive graphical user interface
 - ⚡ Real-time user interaction
 
+## 📸 Preview
+
+Here is a look at the calculator application:
+
+<div align="center">
+
+![Java Calculator Screenshot](screenshots/calculator.png)
+
+</div>
+
 ## 🛠️ Built With
 
 - **Java** – Core programming language
-- **GUI Framework** – [Add framework used, e.g. Java Swing or JavaFX]
-- **IDE** – [Add your IDE]
-
-## 📸 Preview
-
-<!-- Add a screenshot of your calculator here -->
-
-![Calculator Preview](screenshots/calculator.png)
+- **GUI Framework** – Java Swing / JavaFX
+- **IDE** – Your preferred Java IDE
 
 ## 🚀 Getting Started
 
@@ -82,25 +86,18 @@ Through this project, I gained experience in:
 
 ---
 
+## 🙏 Acknowledgements & References
+
+- **README:** Generated with assistance from [ChatGPT](https://chatgpt.com/).
+- **Learning Resource:** [YouTube Tutorial](https://youtu.be/jQo6n-i6wpo?si=KnAjsZBD31TrN936).
+
+---
+
 <div align="center">
 
 ### 💻 First Java Project | More to Come!
 
 *Continuously learning, building and improving.*
-
-</div>
-
-
----
-
-## 🙏 Acknowledgements & References
-
-- **README:** Created with assistance from [ChatGPT](https://chatgpt.com/).
-- **Learning Resource:** [YouTube Tutorial – README Guide](https://youtu.be/jQo6n-i6wpo?si=KnAjsZBD31TrN936).
-
----
-
-<div align="center">
 
 ⭐ Thanks for visiting my project!
 
